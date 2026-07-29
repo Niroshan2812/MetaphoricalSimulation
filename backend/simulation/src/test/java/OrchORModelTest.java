@@ -34,6 +34,9 @@ public class OrchORModelTest {
 
             @Override
             public void reset() { this.stress = 0.0; }
+
+            @Override
+            public void setActive(boolean state){}
         };
 
         

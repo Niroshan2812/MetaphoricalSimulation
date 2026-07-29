@@ -15,5 +15,8 @@ public interface INode{
 
     // Reset node back to superposition 
     void reset();
-    
+
+    // forcess the node into a specific state 
+    void setActive(boolean state);
+
 }

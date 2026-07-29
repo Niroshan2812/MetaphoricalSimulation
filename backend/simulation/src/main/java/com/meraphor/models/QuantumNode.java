@@ -50,9 +50,14 @@ public class QuantumNode implements INode {
         // restore the default superposition state 
         this.probState1 = 0.5;
         this.accumulatedStress = 0.0;
-        
+
     }
 
+    @Override
+    public void setActive(boolean state){
+        // Directly ovvride the quantum state with a classical deterministic state 
+        this.active = state;
+    }
 
 
     
