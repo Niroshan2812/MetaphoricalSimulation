@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+/dist/
+/build/
+/target/
+**/target/
+**/build/
+**/dist/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+
+# Java / Maven
+*.class
+*.jar
+*.war
+*.ear
+
+# Test output
+coverage/
+
+# Frontend cache
+.cache/
+.parcel-cache/
+
+# Temporary files
+tmp/
+temp/
