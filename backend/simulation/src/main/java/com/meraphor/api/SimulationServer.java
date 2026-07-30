@@ -13,7 +13,7 @@ public class SimulationServer {
     public static void main(String[] args) {
         // initialized the simulation grid with a size of 10 * 10
 
-        int size =10;
+        int size = 20;
         INode[][] grid = new INode[size][size];
 
         // populated the grid with inactive quantumNodes
